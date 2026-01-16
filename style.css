@@ -1,0 +1,16 @@
+form{
+    border: 2px solid red;
+    width: fit-content;
+    padding: 10px;
+    margin-left: 30%;
+    border-radius: 10px;
+    background-image: url('https://cdn.pixabay.com/photo/2022/08/24/20/54/subscribe-7408764_1280.png');
+}
+h1{
+    margin-left: 30%;
+    color: darkgreen;
+}
+h2{
+    margin-left: 30%;
+    font-size: 13px;
+}  
